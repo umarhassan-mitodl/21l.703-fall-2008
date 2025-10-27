@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides a list of texts for the course, links to web resources,
   and the schedule of reading assignments.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -14,7 +12,7 @@ uid: 845edb4f-1976-fa3d-9177-f667ed828758
 Texts
 -----
 
-Aristophanes. _Lysistrata and Other Plays_. New York, NY: Penguin Classics, 2003. ISBN: 9780140448146. \[[Download](http://www.gutenberg.org/etext/7700) a version of _Lysistrata_ from Project Gutenberg.\]
+Aristophanes. _Lysistrata and Other Plays_. New York, NY: Penguin Classics, 2003. ISBN: 9780140448146. \[{{% resource_link "14f09222-1019-4540-93dd-536595b9c72a" "Download" %}} a version of _Lysistrata_ from Project Gutenberg.\]
 
 Corrie, Rachel, Alan Rickman, and Katherine Viner. _My Name is Rachel Corrie_. 2nd ed. London, UK: Nick Hern Books, 2008. ISBN: 9781854599469.
 
@@ -30,7 +28,7 @@ Odets, Clifford. _Waiting for Lefty and Other Plays_. New York, NY: Grove Press,
 
 Parks, Suzan-Lori. _Topdog/Underdog_. New York, NY: Dramatist's Play Service, 2004. ISBN: 9780822219835.
 
-Shaw, George Bernard. _Mrs. Warren's Profession_. Edited by Kindle. Digireads.com, 2004. \[[Download](http://www.gutenberg.org/etext/1097) a version of this work from Project Gutenberg.\]
+Shaw, George Bernard. _Mrs. Warren's Profession_. Edited by Kindle. Digireads.com, 2004. \[{{% resource_link "e77d46b1-44b0-4c2a-8dc9-f8a49f43e724" "Download" %}} a version of this work from Project Gutenberg.\]
 
 Williams, Tennessee. _Streetcar Named Desire_. Edited by Jordan Yale Miller. Upper Saddle River, New Jersey: Prentice Hall, 1972. ISBN: 9780138514853.
 
@@ -38,39 +36,39 @@ Williams, Tennessee. _Streetcar Named Desire_. Edited by Jordan Yale Miller. Upp
 
 Aldgate, Anthony, and James T. Robinson. _Censorship in Theatre and Cinema_. Edinburgh, UK: Edinburgh University Press, 2005. ISBN: 9780748619610.
 
-Houchin, John H. _Censorship of the American Theatre in the Twentieth Century_. Cambridge, UK: Cambridge University Press, 2009. ISBN: 9780521108355. \[[Preview](http://books.google.com/books?id=C_vVFHzvLpAC&pg=PAfrontcover) this book in Google Books.\]
+Houchin, John H. _Censorship of the American Theatre in the Twentieth Century_. Cambridge, UK: Cambridge University Press, 2009. ISBN: 9780521108355. \[{{% resource_link "6764a4ea-7016-4d00-95c7-d95a11365fad" "Preview" %}} this book in Google Books.\]
 
 Sova, Dawn B. _Banned Plays_. New York, NY: Facts on File, 2004. ISBN: 9780816050703.
 
 **(Additional Background Reading on Censorship)**
 
-Mackay, Scott. "[Author Visits Providence Production](http://www.projo.com/news/content/ensler_03-03-08_LI97N1T_v26.2a4ef9d.html)." _The Providence Journal_ (March 3, 2008): 1-2.
+Mackay, Scott. "{{% resource_link "7a3251a0-1a3b-46d5-8a1c-45ef870e714d" "Author Visits Providence Production" %}}." _The Providence Journal_ (March 3, 2008): 1-2.
 
-Reardon, William R. "[The Tradition behind Bostonian Censorship](http://www.jstor.org/pss/3203698)." _The Educational Theatre Journal_ 7, no. 2 (May 1955): 97-101.
+Reardon, William R. "{{% resource_link "64562de2-a550-426f-a354-f3615533ce47" "The Tradition behind Bostonian Censorship" %}}." _The Educational Theatre Journal_ 7, no. 2 (May 1955): 97-101.
 
-Taranto, James. "[The Prurience and Prejudice of Holly Hughes](http://www.jamestaranto.com/hughes.htm)." _New York City Tribune_ (October 8, 1990).
+Taranto, James. "{{% resource_link "19e2f0b9-ac3e-41e2-90a9-20be1bf6f566" "The Prurience and Prejudice of Holly Hughes" %}}." _New York City Tribune_ (October 8, 1990).
 
-Hammer, Joshua. "[The Death of Rachel Corrie](http://www.motherjones.com/politics/2003/09/death-rachel-corrie)." _Mother Jones_ (September/October 2003): 1-11.
+Hammer, Joshua. "{{% resource_link "75b71e01-289d-4645-b961-6a9f2f13e687" "The Death of Rachel Corrie" %}}." _Mother Jones_ (September/October 2003): 1-11.
 
-Shaw, Bernard. "[Mrs. Warren's Profession. The Author's Apology](http://www.gutenberg.org/ebooks/1097)." _The EServer Drama Collection_ (January 1902): 1-14.
+Shaw, Bernard. "{{% resource_link "23aafdb3-6f23-4206-a1e5-e7013f4203cd" "Mrs. Warren's Profession. The Author's Apology" %}}." _The EServer Drama Collection_ (January 1902): 1-14.
 
-[Statement by Holly Hughes, plaintiff/respondent, on the U.S. Supreme Court "Decency" Ruling](http://web.archive.org/web/20111008112939/http://www.csulb.edu/~jvancamp/doc29.html). (June 30, 1998): 1-2.
+{{% resource_link "95307dcd-fc84-4cd3-bbda-cf31ee3ba44f" "Statement by Holly Hughes, plaintiff/respondent, on the U.S. Supreme Court \"Decency\" Ruling" %}}. (June 30, 1998): 1-2.
 
 **(Web Resources on Censorship)**
 
-D'Entremon, Jim. "[Pilgrims' Progress: Boston's Gay History](http://www.guidemag.com/magcontent/invokemagcontent.cfm?ID=211D6820-56B6-41CB-8DF1503C48C70284)." _The Guide Magazine_, November 2007.
+D'Entremon, Jim. "{{% resource_link "b413e179-4973-4796-a95c-a08612be78d5" "Pilgrims' Progress: Boston's Gay History" %}}." _The Guide Magazine_, November 2007.
 
 Havis, Allan. "American Political Plays and Culture Post 9/11." _Marshall Institute Blog_, September 5, 2007.
 
-Goodman, Amy, and Juan Gonzalez. "[My Name is Rachel Corrie](http://www.democracynow.org/2006/3/22/my_name_is_rachel_corrie_a)." _Democracy Now, TV/Radio News Program Debate_, March 22, 2006.
+Goodman, Amy, and Juan Gonzalez. "{{% resource_link "1df9b782-9814-4bd1-979c-001b1e6c88d7" "My Name is Rachel Corrie" %}}." _Democracy Now, TV/Radio News Program Debate_, March 22, 2006.
 
-Brantley, Ben. "[Celebrating Shaw…and Mrs. Warren's Profession](http://www.nytimes.com/2005/09/16/theater/newsandfeatures/16shaw.html?_r=3)." _The New York Times_, September 16, 2005.
+Brantley, Ben. "{{% resource_link "08892a16-46b2-416a-b254-f88b0fd7564f" "Celebrating Shaw…and Mrs. Warren's Profession" %}}." _The New York Times_, September 16, 2005.
 
-Butterfield, Fox. "[Boston Journal; In a Furor Over Photos, An Echo of City's Past](http://www.nytimes.com/1990/07/31/us/boston-journal-in-furor-over-photos-an-echo-of-city-s-past.html)." _The New York Times_, July 31, 1990.
+Butterfield, Fox. "{{% resource_link "c00e2f65-5a25-45a7-9c20-9959d8b649b0" "Boston Journal; In a Furor Over Photos, An Echo of City's Past" %}}." _The New York Times_, July 31, 1990.
 
-[_Banned in Boston_](http://library.bu.edu/c.php?g=571177&p=3937290). Research Guide by Boston University Library.
+{{% resource_link "7c0ccb04-f18a-43dc-a597-2dd3f7516bcf" "_Banned in Boston_" %}}. Research Guide by Boston University Library.
 
-[_Defending Reproductive Rights in Cyberspace_](http://www.aclu.org/reproductiverights/gen/16532res19961031.html). American Civil Liberties Union, October 31, 1996.
+{{% resource_link "54af8c69-7664-42a3-9086-af3538c41400" "_Defending Reproductive Rights in Cyberspace_" %}}. American Civil Liberties Union, October 31, 1996.
 
 {{< tableopen >}}
 {{< theadopen >}}
@@ -99,7 +97,7 @@ Overview; questions; what's "obscene"?
 2
 {{< tdclose >}}
 {{< tdopen >}}
-Shaw, Bernard. [_Mrs. Warren's Profession_](http://www.gutenberg.org/etext/1097) (1893).
+Shaw, Bernard. {{% resource_link "e77d46b1-44b0-4c2a-8dc9-f8a49f43e724" "_Mrs. Warren's Profession_" %}} (1893).
 {{< tdclose >}}
 
 {{< trclose >}}
@@ -146,7 +144,7 @@ US Code: obscene materials (current law) 1460; 1461; US Statutes: obscene litera
 5
 {{< tdclose >}}
 {{< tdopen >}}
-Ibsen, Henrik. [_Ghosts_](http://www.gutenberg.org/etext/2467) (1881).
+Ibsen, Henrik. {{% resource_link "34c029a7-f656-411c-bae3-b581890aa93c" "_Ghosts_" %}} (1881).
 {{< tdclose >}}
 
 {{< trclose >}}
@@ -155,7 +153,7 @@ Ibsen, Henrik. [_Ghosts_](http://www.gutenberg.org/etext/2467) (1881).
 6
 {{< tdclose >}}
 {{< tdopen >}}
-Aristophanes. [_Lysistrata_](http://www.gutenberg.org/etext/7700) (411 BCE).
+Aristophanes. {{% resource_link "14f09222-1019-4540-93dd-536595b9c72a" "_Lysistrata_" %}} (411 BCE).
 {{< tdclose >}}
 
 {{< trclose >}}
